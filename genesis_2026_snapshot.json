@@ -15,6 +15,7 @@
   "benchmark_v3_2026_staked_eur": 363.53,
   "benchmark_v3_2026_mean_clv_it_pct": -0.01,
   "benchmark_v3_2026_mean_clv_sharp_pct": -1.67,
-  "archive_2026_settled_sha256": "c19ca4347b7f990ddaa2096d0ffa3e472de429470ae1b72b7d11730652fa3221",
-  "archive_v3_benchmark_2026_sha256": "2e9cf5b598eae1bae5cb7db0172a08c41cd2cedfec4bef2d3795b573d2f46145"
+  "archive_2026_settled_sha256": "6bb5b9348e84d10f8be7a0182b473924796bc6c75d3849f31c83a6b3442a1b1d",
+  "archive_v3_benchmark_2026_sha256": "fe2462336569ba49c7f325b412bc523dc11865129e0b5f80927f5f757212f41f",
+  "hash_normalization": "LF (\\n) cross-platform canonical"
 }

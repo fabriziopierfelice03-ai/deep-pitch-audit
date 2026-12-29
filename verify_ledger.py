@@ -30,11 +30,10 @@ def sha256_text(text: str) -> str:
 
 
 def sha256_file(path: str) -> str:
-    h = hashlib.sha256()
+    """Line-ending-normalized (LF) SHA-256 so verification is identical on Windows, Linux, and macOS."""
     with open(path, "rb") as fp:
-        for chunk in iter(lambda: fp.read(65536), b""):
-            h.update(chunk)
-    return h.hexdigest()
+        raw = fp.read().replace(b"\r\n", b"\n")
+    return hashlib.sha256(raw).hexdigest()
 
 
 def parse_float(val: Any) -> Optional[float]:
