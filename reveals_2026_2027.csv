@@ -1,0 +1,1 @@
+commit_id,commit_ts_utc,settled_ts_utc,ledger,track,date,league,match,market,bet,lineup_type,model_prob_pct,fair_odds,adm_best_odds,adm_book,exec_odds,ev_perc,stake_eur,result,closing_fair_prob,clv_it,clv_sharp,pnl_it,pnl_sharp,extra_meta,salt,sha256,payload_canonical
