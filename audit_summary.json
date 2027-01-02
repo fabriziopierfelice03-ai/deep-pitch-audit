@@ -1,12 +1,12 @@
 {
-  "updated_utc": "2027-01-02T16:20:06Z",
+  "updated_utc": "2027-01-02T16:32:04Z",
   "protocol": "SHA-256 Commit-Reveal v1",
   "genesis_2026_settled_bets": 142,
-  "total_sealed_commits": 53,
+  "total_sealed_commits": 55,
   "total_revealed_bets": 22,
   "verified_hash_matches": 22,
   "hash_integrity_ok": true,
-  "pending_unrevealed_commits": 31,
+  "pending_unrevealed_commits": 33,
   "main_commits": 8,
-  "shadow_commits": 45
+  "shadow_commits": 47
 }
